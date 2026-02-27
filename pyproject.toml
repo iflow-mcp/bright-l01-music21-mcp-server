@@ -3,7 +3,7 @@ requires = ["poetry-core>=1.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [project]
-name = "music21-mcp-server"
+name = "iflow-mcp_brightliu-music21-mcp-server"
 version = "1.0.0"
 description = "Professional multi-interface music analysis server built on music21, providing MCP Server, HTTP API, CLI tools, and Python library interfaces for comprehensive music analysis and composition."
 readme = "README.md"
@@ -40,7 +40,7 @@ dependencies = [
     "python-dotenv>=1.0.0",
     "psutil>=5.9.0",
     "mcp>=1.11.0",
-    "fastmcp==2.9.0",
+    "fastmcp>=3.0.0",
     "bleach>=6.1.0",
     "pathvalidate>=3.2.0",
     "fastapi>=0.115.0",
@@ -49,7 +49,7 @@ dependencies = [
 ]
 
 [tool.poetry]
-name = "music21-mcp-server"
+name = "iflow-mcp_brightliu-music21-mcp-server"
 version = "1.0.0"
 description = "Enterprise-grade Model Context Protocol server for music analysis and composition"
 authors = ["Bright Liu <brightliu@college.harvard.edu>"]
